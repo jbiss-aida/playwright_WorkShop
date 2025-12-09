@@ -1,0 +1,449 @@
+[
+  {
+    "description": "  Je souhaite me connecter sur l'application COMET",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;je-souhaite-me-connecter-avec-des-données-valides",
+        "keyword": "Scénario",
+        "line": 7,
+        "name": "Je souhaite me connecter avec des données valides",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 825673000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Etant donné que ",
+            "line": 8,
+            "name": "Je suis sur la page de connexion de l'application COMET",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10456665499
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "username",
+                      "admin@comet.fr"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "password",
+                      "admin"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Quand ",
+            "line": 9,
+            "name": "Je saisis les identifiants de connexion",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:13"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 10273356700,
+              "error_message": "page.waitForSelector: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('#edit-name') to be visible\u001b[22m\n\n    at LoginPage.waitFor (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\basePage.ts:30:21)\n    at LoginPage.fillText (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\basePage.ts:21:16)\n    at LoginPage.fillUsername (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\pages\\LoginPage.ts:12:16)\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\steps\\LoginSteps.ts:18:30)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Et ",
+            "line": 12,
+            "name": "Je clique sur le bouton Se connecter",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Alors ",
+            "line": 13,
+            "name": "Je suis redirigé vers la page d'accueil avec l'adresse",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:28"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 19246700,
+              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\common-hooks.ts:86:38)"
+            },
+            "embeddings": [
+              {
+                "data": "QnJvd3NlcjpjaHJvbWl1bSBWZXJzaW9uOiAxNDMuMC43NDk5LjQ=",
+                "mime_type": "text/plain"
+              },
+              {
+                "data": "U3RhdHVzOiBGQUlMRUQuIER1cmF0aW9uOjEwcw==",
+                "mime_type": "text/plain"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 2
+          },
+          {
+            "name": "@smoketest",
+            "line": 2
+          },
+          {
+            "name": "@tnr",
+            "line": 2
+          },
+          {
+            "name": "@login_valide",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 3,
+    "keyword": "Fonctionnalité",
+    "name": "Login",
+    "tags": [
+      {
+        "name": "@login",
+        "line": 2
+      },
+      {
+        "name": "@smoketest",
+        "line": 2
+      },
+      {
+        "name": "@tnr",
+        "line": 2
+      }
+    ],
+    "uri": "tests\\feature\\Connexion.feature"
+  },
+  {
+    "description": "  Je souhaite comparer des iamges",
+    "elements": [
+      {
+        "description": "",
+        "id": "compare-image;je-souhaite-comparer-des-iamges",
+        "keyword": "Scénario",
+        "line": 7,
+        "name": "Je souhaite comparer des iamges",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 436143299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Etant donné que ",
+            "line": 8,
+            "name": "Je suis sur la page de connexion de l'application COMET",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:7"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 2316482700,
+              "error_message": "page.goto: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\steps\\LoginSteps.ts:10:16)"
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "username",
+                      "admin@comet.fr"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "password",
+                      "admin"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Quand ",
+            "line": 9,
+            "name": "Je saisis les identifiants de connexion",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:13"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Et ",
+            "line": 12,
+            "name": "Je clique sur le bouton Se connecter",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Quand ",
+            "line": 13,
+            "name": "Je capture une capture d'écran et je compare avec \"reference-images/homepage.png\"",
+            "match": {
+              "location": "tests\\steps\\CompareImageSteps.ts:7"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 16428299,
+              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\common-hooks.ts:86:38)"
+            },
+            "embeddings": [
+              {
+                "data": "QnJvd3NlcjpjaHJvbWl1bSBWZXJzaW9uOiAxNDMuMC43NDk5LjQ=",
+                "mime_type": "text/plain"
+              },
+              {
+                "data": "U3RhdHVzOiBGQUlMRUQuIER1cmF0aW9uOjJz",
+                "mime_type": "text/plain"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@image",
+            "line": 2
+          },
+          {
+            "name": "@smoketest",
+            "line": 2
+          },
+          {
+            "name": "@tnr",
+            "line": 2
+          },
+          {
+            "name": "@compareImage",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "compare-image",
+    "line": 3,
+    "keyword": "Fonctionnalité",
+    "name": "Compare image",
+    "tags": [
+      {
+        "name": "@image",
+        "line": 2
+      },
+      {
+        "name": "@smoketest",
+        "line": 2
+      },
+      {
+        "name": "@tnr",
+        "line": 2
+      }
+    ],
+    "uri": "tests\\feature\\compareImage.feature"
+  },
+  {
+    "description": "  Je souhaite me connecter sur l'application COMET",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;je-souhaite-me-connecter-avec-des-données-valides",
+        "keyword": "Scénario",
+        "line": 7,
+        "name": "Je souhaite me connecter avec des données valides",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 447113000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Etant donné que ",
+            "line": 8,
+            "name": "Je suis sur la page de connexion de l'application COMET",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:7"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 3555933900,
+              "error_message": "page.goto: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\steps\\LoginSteps.ts:10:16)"
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "username",
+                      "admin@comet.fr"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "password",
+                      "admin"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Quand ",
+            "line": 9,
+            "name": "Je saisis les identifiants de connexion",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:13"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Et ",
+            "line": 12,
+            "name": "Je clique sur le bouton Se connecter",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Alors ",
+            "line": 13,
+            "name": "Je suis redirigé vers la page d'accueil avec l'adresse",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:28"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "failed",
+              "duration": 11444999,
+              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\common-hooks.ts:86:38)"
+            },
+            "embeddings": [
+              {
+                "data": "QnJvd3NlcjpjaHJvbWl1bSBWZXJzaW9uOiAxNDMuMC43NDk5LjQ=",
+                "mime_type": "text/plain"
+              },
+              {
+                "data": "U3RhdHVzOiBGQUlMRUQuIER1cmF0aW9uOjNz",
+                "mime_type": "text/plain"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@login",
+            "line": 2
+          },
+          {
+            "name": "@smoketest",
+            "line": 2
+          },
+          {
+            "name": "@tnr",
+            "line": 2
+          },
+          {
+            "name": "@login_valide",
+            "line": 6
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 3,
+    "keyword": "Fonctionnalité",
+    "name": "Login",
+    "tags": [
+      {
+        "name": "@login",
+        "line": 2
+      },
+      {
+        "name": "@smoketest",
+        "line": 2
+      },
+      {
+        "name": "@tnr",
+        "line": 2
+      }
+    ],
+    "uri": "tests\\feature\\login.feature"
+  }
+]
