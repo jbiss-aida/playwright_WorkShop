@@ -1,8 +1,10 @@
 export const LOCATORS = {
 
-    username: '#edit-name',
-    password: '#edit-pass',
-    btnConnexion: '#edit-submit',
-    toolbarItemUser: 'id=subtext-user'
+    login: '//a[normalize-space()="Log in"]',
+    email: '#Email',
+    password: '#Password',
+    btnLogin: '//input[@value="Log in"]',
+    homeEmail: '//a[normalize-space()="jbissaida@gmail.com"]'
+   
 
   };

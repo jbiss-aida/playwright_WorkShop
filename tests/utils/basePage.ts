@@ -1,8 +1,7 @@
 import {Page} from '@playwright/test';
 
-/**
- * @author Zied Hannachi
- * */
+
+
 export default class BaseAction {
 
   public page: Page;

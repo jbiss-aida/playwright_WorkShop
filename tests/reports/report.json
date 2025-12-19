@@ -1,33 +1,46 @@
 [
   {
-    "description": "  Je souhaite me connecter sur l'application COMET",
+    "description": "  I want to log in to the webshop application",
     "elements": [
       {
         "description": "",
-        "id": "login;je-souhaite-me-connecter-avec-des-données-valides",
-        "keyword": "Scénario",
-        "line": 7,
-        "name": "Je souhaite me connecter avec des données valides",
+        "id": "login;i-want-to-log-in-with-valid-credentials",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "I want to log in with valid credentials",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 825673000
+              "duration": 447639000
             }
           },
           {
             "arguments": [],
-            "keyword": "Etant donné que ",
-            "line": 8,
-            "name": "Je suis sur la page de connexion de l'application COMET",
+            "keyword": "Given ",
+            "line": 9,
+            "name": "I am on the webshop application",
             "match": {
-              "location": "tests\\steps\\LoginSteps.ts:7"
+              "location": "tests\\steps\\LoginSteps.ts:9"
             },
             "result": {
               "status": "passed",
-              "duration": 10456665499
+              "duration": 2115918199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I click on log in Link",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 411809900
             }
           },
           {
@@ -36,64 +49,62 @@
                 "rows": [
                   {
                     "cells": [
-                      "username",
-                      "admin@comet.fr"
+                      "email",
+                      "jbissaida@gmail.com"
                     ]
                   },
                   {
                     "cells": [
                       "password",
-                      "admin"
+                      "Test2025*"
                     ]
                   }
                 ]
               }
             ],
-            "keyword": "Quand ",
-            "line": 9,
-            "name": "Je saisis les identifiants de connexion",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:13"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 10273356700,
-              "error_message": "page.waitForSelector: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('#edit-name') to be visible\u001b[22m\n\n    at LoginPage.waitFor (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\basePage.ts:30:21)\n    at LoginPage.fillText (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\basePage.ts:21:16)\n    at LoginPage.fillUsername (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\pages\\LoginPage.ts:12:16)\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\steps\\LoginSteps.ts:18:30)"
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Et ",
-            "line": 12,
-            "name": "Je clique sur le bouton Se connecter",
+            "keyword": "And ",
+            "line": 11,
+            "name": "I enter the login credentials",
             "match": {
               "location": "tests\\steps\\LoginSteps.ts:22"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 123866799
             }
           },
           {
             "arguments": [],
-            "keyword": "Alors ",
-            "line": 13,
-            "name": "Je suis redirigé vers la page d'accueil avec l'adresse",
+            "keyword": "And ",
+            "line": 14,
+            "name": "I click on the Sign In button",
             "match": {
-              "location": "tests\\steps\\LoginSteps.ts:28"
+              "location": "tests\\steps\\LoginSteps.ts:32"
             },
             "result": {
-              "status": "skipped",
-              "duration": 0
+              "status": "passed",
+              "duration": 461742600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I am redirected to the home page with the correct URL",
+            "match": {
+              "location": "tests\\steps\\LoginSteps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173400
             }
           },
           {
             "keyword": "After",
             "hidden": true,
             "result": {
-              "status": "failed",
-              "duration": 19246700,
-              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\common-hooks.ts:86:38)"
+              "status": "passed",
+              "duration": 392257499
             },
             "embeddings": [
               {
@@ -101,7 +112,7 @@
                 "mime_type": "text/plain"
               },
               {
-                "data": "U3RhdHVzOiBGQUlMRUQuIER1cmF0aW9uOjEwcw==",
+                "data": "U3RhdHVzOiBQQVNTRUQuIER1cmF0aW9uOjBz",
                 "mime_type": "text/plain"
               }
             ]
@@ -121,16 +132,16 @@
             "line": 2
           },
           {
-            "name": "@login_valide",
-            "line": 6
+            "name": "@login_valid",
+            "line": 7
           }
         ],
         "type": "scenario"
       }
     ],
     "id": "login",
-    "line": 3,
-    "keyword": "Fonctionnalité",
+    "line": 4,
+    "keyword": "Feature",
     "name": "Login",
     "tags": [
       {
@@ -146,93 +157,63 @@
         "line": 2
       }
     ],
-    "uri": "tests\\feature\\Connexion.feature"
+    "uri": "tests\\feature\\login\\Login.feature"
   },
   {
-    "description": "  Je souhaite comparer des iamges",
+    "description": "  I want to apply filter by article",
     "elements": [
       {
         "description": "",
-        "id": "compare-image;je-souhaite-comparer-des-iamges",
-        "keyword": "Scénario",
-        "line": 7,
-        "name": "Je souhaite comparer des iamges",
+        "id": "login;i-search-un-article-from-the-filter",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "I search un article from the filter",
         "steps": [
           {
             "keyword": "Before",
             "hidden": true,
             "result": {
               "status": "passed",
-              "duration": 436143299
+              "duration": 180326500
             }
           },
           {
             "arguments": [],
-            "keyword": "Etant donné que ",
-            "line": 8,
-            "name": "Je suis sur la page de connexion de l'application COMET",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:7"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 2316482700,
-              "error_message": "page.goto: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\steps\\LoginSteps.ts:10:16)"
-            }
-          },
-          {
-            "arguments": [
-              {
-                "rows": [
-                  {
-                    "cells": [
-                      "username",
-                      "admin@comet.fr"
-                    ]
-                  },
-                  {
-                    "cells": [
-                      "password",
-                      "admin"
-                    ]
-                  }
-                ]
-              }
-            ],
-            "keyword": "Quand ",
+            "keyword": "Given ",
             "line": 9,
-            "name": "Je saisis les identifiants de connexion",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:13"
-            },
+            "name": "I am on the webshop home",
             "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
           {
             "arguments": [],
-            "keyword": "Et ",
+            "keyword": "When ",
+            "line": 10,
+            "name": "I complete the field with \"digital SLR Camera\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "I click on the button \"Search\"",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
             "line": 12,
-            "name": "Je clique sur le bouton Se connecter",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:22"
-            },
+            "name": "The article should display",
             "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Quand ",
-            "line": 13,
-            "name": "Je capture une capture d'écran et je compare avec \"reference-images/homepage.png\"",
-            "match": {
-              "location": "tests\\steps\\CompareImageSteps.ts:7"
-            },
-            "result": {
-              "status": "skipped",
+              "status": "undefined",
               "duration": 0
             }
           },
@@ -240,158 +221,8 @@
             "keyword": "After",
             "hidden": true,
             "result": {
-              "status": "failed",
-              "duration": 16428299,
-              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\common-hooks.ts:86:38)"
-            },
-            "embeddings": [
-              {
-                "data": "QnJvd3NlcjpjaHJvbWl1bSBWZXJzaW9uOiAxNDMuMC43NDk5LjQ=",
-                "mime_type": "text/plain"
-              },
-              {
-                "data": "U3RhdHVzOiBGQUlMRUQuIER1cmF0aW9uOjJz",
-                "mime_type": "text/plain"
-              }
-            ]
-          }
-        ],
-        "tags": [
-          {
-            "name": "@image",
-            "line": 2
-          },
-          {
-            "name": "@smoketest",
-            "line": 2
-          },
-          {
-            "name": "@tnr",
-            "line": 2
-          },
-          {
-            "name": "@compareImage",
-            "line": 6
-          }
-        ],
-        "type": "scenario"
-      }
-    ],
-    "id": "compare-image",
-    "line": 3,
-    "keyword": "Fonctionnalité",
-    "name": "Compare image",
-    "tags": [
-      {
-        "name": "@image",
-        "line": 2
-      },
-      {
-        "name": "@smoketest",
-        "line": 2
-      },
-      {
-        "name": "@tnr",
-        "line": 2
-      }
-    ],
-    "uri": "tests\\feature\\compareImage.feature"
-  },
-  {
-    "description": "  Je souhaite me connecter sur l'application COMET",
-    "elements": [
-      {
-        "description": "",
-        "id": "login;je-souhaite-me-connecter-avec-des-données-valides",
-        "keyword": "Scénario",
-        "line": 7,
-        "name": "Je souhaite me connecter avec des données valides",
-        "steps": [
-          {
-            "keyword": "Before",
-            "hidden": true,
-            "result": {
               "status": "passed",
-              "duration": 447113000
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Etant donné que ",
-            "line": 8,
-            "name": "Je suis sur la page de connexion de l'application COMET",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:7"
-            },
-            "result": {
-              "status": "failed",
-              "duration": 3555933900,
-              "error_message": "page.goto: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n\u001b[2m  - navigating to \"https://demowebshop.tricentis.com/\", waiting until \"load\"\u001b[22m\n\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\steps\\LoginSteps.ts:10:16)"
-            }
-          },
-          {
-            "arguments": [
-              {
-                "rows": [
-                  {
-                    "cells": [
-                      "username",
-                      "admin@comet.fr"
-                    ]
-                  },
-                  {
-                    "cells": [
-                      "password",
-                      "admin"
-                    ]
-                  }
-                ]
-              }
-            ],
-            "keyword": "Quand ",
-            "line": 9,
-            "name": "Je saisis les identifiants de connexion",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:13"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Et ",
-            "line": 12,
-            "name": "Je clique sur le bouton Se connecter",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:22"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "arguments": [],
-            "keyword": "Alors ",
-            "line": 13,
-            "name": "Je suis redirigé vers la page d'accueil avec l'adresse",
-            "match": {
-              "location": "tests\\steps\\LoginSteps.ts:28"
-            },
-            "result": {
-              "status": "skipped",
-              "duration": 0
-            }
-          },
-          {
-            "keyword": "After",
-            "hidden": true,
-            "result": {
-              "status": "failed",
-              "duration": 11444999,
-              "error_message": "page.screenshot: Target page, context or browser has been closed\n    at DefaultCustomWorld.<anonymous> (C:\\Users\\Seiffeddine Hamdi\\eclipse-workspace\\Playwright_Cucumber\\playwright-cucumber-master\\tests\\utils\\common-hooks.ts:86:38)"
+              "duration": 118432700
             },
             "embeddings": [
               {
@@ -399,8 +230,12 @@
                 "mime_type": "text/plain"
               },
               {
-                "data": "U3RhdHVzOiBGQUlMRUQuIER1cmF0aW9uOjNz",
+                "data": "U3RhdHVzOiBVTkRFRklORUQuIER1cmF0aW9uOjBz",
                 "mime_type": "text/plain"
+              },
+              {
+                "data": "iVBORw0KGgoAAAANSUhEUgAABVYAAAMACAIAAABAXKuVAAAQAElEQVR4nOzYQQEAMAgAIR/2r+x67CAGe3cDAAAA/G4HAAAACFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAxAIh1wAAAnpJREFUAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEhQAAAAAJCgAAAAASFAAAAAAkKAAAAAAIEEBAAAAQIICAAAAgAQFAAAAAAkKAAAAABIUAAAAACQoAAAAAEhQAAAAAJCgAAAAACBBAQAAAECCAgAAAIAEBQAAAAAJCgAAAAASFAAAAAAkKAAAAABIUAAAAACQoAAAAAAgQQEAAABAggIAAACABAUAAAAACQoAAAAAEh4AAAD//1Q+/VoAAAAGSURBVAMAUDwO/pSYiq0AAAAASUVORK5CYII=",
+                "mime_type": "tests/reports/image/png"
               }
             ]
           }
@@ -419,16 +254,16 @@
             "line": 2
           },
           {
-            "name": "@login_valide",
-            "line": 6
+            "name": "@login_valid",
+            "line": 7
           }
         ],
         "type": "scenario"
       }
     ],
     "id": "login",
-    "line": 3,
-    "keyword": "Fonctionnalité",
+    "line": 4,
+    "keyword": "Feature",
     "name": "Login",
     "tags": [
       {
@@ -444,6 +279,6 @@
         "line": 2
       }
     ],
-    "uri": "tests\\feature\\login.feature"
+    "uri": "tests\\feature\\searchArticle\\search.feature"
   }
 ]

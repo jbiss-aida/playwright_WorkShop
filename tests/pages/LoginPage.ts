@@ -8,20 +8,19 @@ export default class LoginPage extends BaseAction{
     super(page);
   }
 
-  public async fillUsername(username: string) {
-    await this.fillText(LOCATORS.username, username);
-  }
-  public async fillPassword(password: string) {
-    await this.fillText(LOCATORS.password, password);
-  }
-
-  public async clickBtnConnection() {
-    await this.clickElements(LOCATORS.btnConnexion);
-  }
- 
-  public async toolbarItemUser() {
-    return await this.getText(LOCATORS.toolbarItemUser)
-  }
+public async clickLogin() {
+  await this.clickElements(LOCATORS.login);
+}
+public async fillEmail(email: string) {
+  await this.fillText(LOCATORS.email, email);
+}
+public async fillPassword(password: string) {
+  await this.fillText(LOCATORS.password, password);
+}
+public async clickbtnLogin(){
+  await this.clickElements(LOCATORS.btnLogin);
+}
+  
 
 }
 
